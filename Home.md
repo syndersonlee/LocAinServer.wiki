@@ -1,6 +1,6 @@
 ### LocAin Server
 
-* [유저]
+* 유저 관리
    * [로그인]()      user/signin POST
    * [회원가입]()      user/signup POST
 * [추가정보입력]()       /additional POST
