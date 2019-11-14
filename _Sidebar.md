@@ -16,4 +16,4 @@
    * [검색리스트](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B2%80%EC%83%89%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 ------
 * [마이페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
-   *[마이페이지 - 찜한공간](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EC%B0%9C%ED%95%9C%EA%B3%B5%EA%B0%84)
+   * [마이페이지 - 찜한공간](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EC%B0%9C%ED%95%9C%EA%B3%B5%EA%B0%84)
