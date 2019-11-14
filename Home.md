@@ -9,8 +9,8 @@
 ------
 * [공간상세](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8)      /space/{spaceIdx} GET
    * [공간상세-예약캘린더](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD-%EC%BA%98%EB%A6%B0%EB%8D%94)      /space/{spaceIdx}/calendar GET   
-   * [공간상세-예약페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD%ED%8E%98%EC%9D%B4%EC%A7%80)      /space/{spaceIdx}/reserve GET
-   * [공간상세-예약신청페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD%EC%8B%A0%EC%B2%AD%ED%8E%98%EC%9D%B4%EC%A7%80)      /space/{spaceIdx}/reserve POST
+   * [공간상세-예약페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD%ED%8E%98%EC%9D%B4%EC%A7%80)      /space/{spaceIdx}/reservation GET
+   * [공간상세-예약신청페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD%EC%8B%A0%EC%B2%AD%ED%8E%98%EC%9D%B4%EC%A7%80)      /space/{spaceIdx}/reservation POST
 ------
 * [검색창](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B2%80%EC%83%89%EC%B0%BD)      /search GET
    * [검색리스트](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B2%80%EC%83%89%EB%A6%AC%EC%8A%A4%ED%8A%B8)      /search?keyword=키워드&minprice=최소가격&maxprice=최대가격&num=인원&comercial=상업적&location=위치 GET
