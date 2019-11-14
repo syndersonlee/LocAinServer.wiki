@@ -6,3 +6,5 @@
    * [추가정보등록](https://github.com/syndersonLEE/LocAinServer/wiki/%EC%B6%94%EA%B0%80%EC%A0%95%EB%B3%B4%EC%9E%85%EB%A0%A5)
 ------
 * [메인페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)
+------
+* [공간상세](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8)
