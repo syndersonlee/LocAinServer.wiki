@@ -18,3 +18,5 @@
 * [마이페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
    * [마이페이지 - 찜한공간](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EC%B0%9C%ED%95%9C%EA%B3%B5%EA%B0%84)
    * [마이페이지 - 예약현황](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EC%98%88%EC%95%BD%ED%98%84%ED%99%A9) 
+------
+* [좋아요/취소 요청](https://github.com/syndersonLEE/LocAinServer/wiki/%EC%A2%8B%EC%95%84%EC%9A%94)
