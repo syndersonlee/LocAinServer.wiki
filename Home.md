@@ -8,6 +8,7 @@
 * [메인화면](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)      /main GET
 ------
 * [공간상세](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8)      /space/{spaceIdx} GET
+   * [공간상세-예약캘린더](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD-%EC%BA%98%EB%A6%B0%EB%8D%94)
    * [공간상세-예약페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD%ED%8E%98%EC%9D%B4%EC%A7%80)      /space/{spaceIdx}/reserve GET
 * [공간상세-예약신청]()      /space/{spaceIdx}/reserve POST
 * [검색창]()      /search GET
