@@ -12,3 +12,4 @@
    * [공간상세 - 예약페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD%ED%8E%98%EC%9D%B4%EC%A7%80)
    * [공간상세 - 예약신청페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B3%B5%EA%B0%84%EC%83%81%EC%84%B8---%EC%98%88%EC%95%BD%EC%8B%A0%EC%B2%AD%ED%8E%98%EC%9D%B4%EC%A7%80)
 ------
+* [검색창](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B2%80%EC%83%89%EC%B0%BD)
