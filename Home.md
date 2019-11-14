@@ -17,5 +17,5 @@
 -----
 * [마이페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)      /mypage GET
    * [마이페이지 - 찜한공간](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80---%EC%B0%9C%ED%95%9C%EA%B3%B5%EA%B0%84) mypage/userLike GET
-* [예약현황]()     /mypage/upcoming/{reserveIdx} GET 
+   * [마이페이지 - 예약]()     /mypage/upcoming/{reserveIdx} GET 
 
