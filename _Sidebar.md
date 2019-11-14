@@ -14,3 +14,5 @@
 ------
 * [검색창](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B2%80%EC%83%89%EC%B0%BD)
    * [검색리스트](https://github.com/syndersonLEE/LocAinServer/wiki/%EA%B2%80%EC%83%89%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+------
+* [마이페이지](https://github.com/syndersonLEE/LocAinServer/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80)
