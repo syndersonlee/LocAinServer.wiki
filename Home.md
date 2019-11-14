@@ -1,7 +1,8 @@
 ### LocAin Server
 
-* [로그인]()      /login POST
-* [회원가입]()      /signup POST
+* [유저]
+   * [로그인]()      user/signin POST
+   * [회원가입]()      user/signup POST
 * [추가정보입력]()       /additional POST
 * [메인화면]()      /main GET
 * [공간상세]()      /space/{spaceIdx} GET
